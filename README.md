@@ -8,7 +8,7 @@ pawprintf is a bootstrapped, multi-product consumer software company by [@mihirm
 
 ### [easyAstrology](https://easyastrology.pawprintf.com)
 - Astrology app combining elements of vedic and western astrology
-- Flutter, Firebase 
+- Flutter, Firebase
 
 More in the pipeline...
 
