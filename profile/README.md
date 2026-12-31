@@ -2,15 +2,18 @@
 pawprintf is a bootstrapped, multi-product consumer software company by [@mihirmodi](https://github.com/mihirmodi)
 
 ## Products
-### [Rectangle One](https://rectangle.one)
-- A comprehensive career management platform - optimize job applications, plan career moves, get career coaching and showcase your professional profile
+### [Compound: Daily Learning](https://compound.fyi)
+- Form a learning habit with 20 minute audio episodes delivered every day
+- Flutter, Postgres
+
+### [Rectangle One](https://rectangle.one) - Coming Soon
+- Give each application the care you'd save for your dream job
 - Next.js, Firebase
 
-### [easyAstrology](https://easyastrology.pawprintf.com)
-- Astrology app combining elements of vedic and western astrology
-- Flutter, Firebase
-
-More in the pipeline...
+## Side Projects
+### [Sliced Chat](https://slicedchat.com)
+- Public chatroom with the ability to 'slice' the feed by topic
+- Elixir / BEAM, Phoenix
 
 ---
 Know more at https://pawprintf.com
