@@ -1,4 +1,4 @@
-# {🐾}
+# pawprintf
 pawprintf is a bootstrapped, multi-product consumer software company by [@mihirmodi](https://github.com/mihirmodi)
 
 ## Products
