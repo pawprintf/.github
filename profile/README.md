@@ -1,5 +1,5 @@
 # pawprintf
-pawprintf is a bootstrapped, multi-product consumer software company by [@mihirmodi](https://github.com/mihirmodi)
+pawprintf ltd is a London-based consumer software company by [@mihirmodi](https://github.com/mihirmodi)
 
 ## Products
 ### [Compound: Daily Learning](https://compound.fyi)
